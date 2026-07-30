@@ -14,4 +14,11 @@ public class Product {
     public int removeProducts(int quantity){
         return this.quantity -= quantity;
     }
+    public String toString(){
+        return name
+                + " - "
+                + price
+                + " - "
+                + quantity
+    }
 }

@@ -14,7 +14,7 @@ public class Main {
         System.out.print("Quantity:");
         int quantity = scan.nextInt();
 
-        System.out.println(product.name + " , " + product.price + " , " + product.quantity);
+        System.out.println(product.toString());
 
         scan.close();   }
     }
