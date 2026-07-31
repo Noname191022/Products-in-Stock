@@ -19,7 +19,7 @@ public class Main {
         product.quantity = quantity;
 
 
-        System.out.println(product.toString());
+        System.out.println(product);
        int quantityAdd;
        int quantityRemove;
         do {
@@ -27,12 +27,12 @@ public class Main {
            System.out.println("Enter the number of products to be added in stock: ");
            quantityAdd = scan.nextInt();
            product.addProducts(quantityAdd);
-           System.out.println("Update data: " + product.toString());
+           System.out.println("Update data: " + product);
            System.out.println();
            System.out.println("Enter the number of products to be removed from stock: ");
            quantityRemove = scan.nextInt();
            product.removeProducts(quantityRemove);
-           System.out.println("Update data: " + product.toString());
+           System.out.println("Update data: " + product);
        } while (quantityAdd != 0 && quantityRemove != 0);
 
         scan.close();   }
