@@ -8,11 +8,11 @@ public class Product {
     public double totalValueInStock(){
         return price*quantity;
     }
-    public void addProducts(int quantity){
-        this.quantity += quantity;
+    public void addProducts(int amount){
+        this.quantity += amount;
     }
-    public void removeProducts(int quantity){
-         this.quantity -= quantity;
+    public void removeProducts(int amount){
+        this.quantity -= amount;
     }
     public String toString(){
         return name
